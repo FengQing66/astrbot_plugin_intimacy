@@ -1,0 +1,28 @@
+{
+  "data_dir": {
+    "description": "用户数据存储目录（相对于 AstrBot data 目录）",
+    "type": "string",
+    "hint": "亲密度数据 JSON 文件的存放路径",
+    "default": "intimacy"
+  },
+  "session_timeout_minutes": {
+    "description": "会话超时时间（分钟）",
+    "type": "int",
+    "hint": "超过此时间无消息则视为新会话开始",
+    "default": 120
+  },
+  "debug": {
+    "description": "调试模式",
+    "type": "bool",
+    "hint": "开启后会在日志中输出亲密度计算详情",
+    "default": false
+  },
+  "keyword_overrides": {
+    "description": "自定义关键词覆盖（JSON 格式，留空使用默认）",
+    "type": "text",
+    "hint": "可选。JSON 对象，key 为类别名（emotional/care/praise/ai_question/insult_interest/attack/tech/banter/beginner/music），value 为关键词数组。仅填写需要覆盖的类别即可。",
+    "default": "",
+    "editor_mode": true,
+    "editor_language": "json"
+  }
+}

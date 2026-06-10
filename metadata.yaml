@@ -1,0 +1,10 @@
+name: astrbot_plugin_intimacy
+display_name: 通用亲密度系统
+desc: 为 AstrBot 提供多维度用户亲密度计算与持久化存储，包含频次/深度/质量/默契四大维度、5档亲密度等级、时间衰减、反感内容扣分等完整机制。支持通过 WebUI 自定义关键词词典，适配任意 Bot 人格。
+short_desc: 通用亲密度系统——让 Bot 记住每一个聊过天的人
+author: FengQing66
+version: 2.0.0
+repo: https://github.com/FengQing66/astrbot_plugin_intimacy
+astrbot_version: '>=4.16.0'
+support_platforms:
+  - aiocqhttp
